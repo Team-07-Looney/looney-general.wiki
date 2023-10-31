@@ -6,6 +6,19 @@
 * **Laura Birau** - [LauraBirau](https://github.com/LauraBirau)
 * **Daniel Bartha** - [DanielBartha](https://github.com/DanielBartha)
 
+# Team agreements
+## Working hours
+## Working place
+| Day | Room |
+| --- | ----------- |
+| Monday | GW311 |
+| Tuesday | GW307 |
+| Wednesday | GW308 |
+| Thursday | GW302 |
+| Friday | GW311 |
+
+## Risk assessment
+
 # Sprint 1
 ## Roles
 * **Team Coach**: Valeria (Back-up Ihor)
