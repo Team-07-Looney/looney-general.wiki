@@ -39,13 +39,15 @@ Example:
 Temporary branches will inevitably (unless cancelled) be merged in `development`. There MUST NOT be any direct merges to `main` from feature/bugfix/test etc. branches. There must be open a pull request for merging to `development`.
 
 ## Pull requests
-Pull requests are mandatory for each feature (and the rest of temp branches) in order to be accepted in `development`. Each pull request must contain the following:
+Pull requests are mandatory for each feature (and the rest of temp branches) in order to be accepted in `development`. Pull requests can be approved, returned for changes, etc. **1 reviewer minimum per pull request**. Each pull request must contain the following:
 
 ### Title
 Short description of what is being introduced - 'Feature - Second factor authentication'
 
 ### Description
-Reference the issue that this pull request will close. Details that the reviewer should know (or should be added to the documentation) before testing. 
+Reference the issue that this pull request will close. Details that the reviewer should know (or should be added to the documentation) before testing.
+
+Link any issues that the pull request will close, by using the closing tags e.g. Closes #1 
 
 Part for "What should be tested". Checkboxes with short description of the functionality that should be tested.
 
