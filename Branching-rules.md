@@ -10,11 +10,11 @@ We will be using the GitFlow branching model for each repository. For more detai
 
 ## Temporary branches
 ### Based on the branching model
-* Feature - to develop new features that branches off the development branch 
-* Release - help prepare a new production release; (from the development branch and must be merged back to both development and main)
+* Feature - to develop new features that branches off the `development` branch 
+* Release - help prepare a new production release; (from the `development` branch and must be merged back to both `development` and `main`)
 * Hotfix - hotfix branches arise from a bug that has been discovered and must be resolved as soon as possible. Most of the time it is "quick and dirty" and can cause technical debt
 ### Our own to make it more specific
-* Bugfix -  branches arise from a bug that has been discovered and must be resolved UNLIKE the hotfix - it's not an urgent one. Most likely in `development` since it's not urgent. Branches off from development branch
+* Bugfix -  branches arise from a bug that has been discovered and must be resolved UNLIKE the hotfix - it's not an urgent one. Most likely in `development` since it's not urgent. Branches off from `development` branch
 * Rework/Refactor - branches that arise because of technical debt
 * Test - branches for experimenting safely on them
 
