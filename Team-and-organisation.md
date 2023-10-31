@@ -6,7 +6,7 @@
 * **Laura Birau** - [LauraBirau](https://github.com/LauraBirau)
 * **Daniel Bartha** - [DanielBartha](https://github.com/DanielBartha)
 
-# Team agreements
+# Team Agreements
 ## Working hours
 ## Working place
 | Day | Room |
