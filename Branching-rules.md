@@ -1,12 +1,12 @@
 # Branching model
-We will be using the GitFlow branching model
+We will be using the GitFlow branching model for each repository. For more detailed view on the model you can scroll to the bottom
 
 <img width="769" alt="image" src="https://github.com/v-stamenova/project-looney/assets/77020646/31b4e4d3-7fc4-4e14-8f3b-e325b4cfe8b7">
 
 # Branches
 ## Forever branches
-* Main
-* Development
+* Main - **protected**
+* Development - **protected**
 
 ## Temporary branches
 ### Based on the branching model
@@ -19,7 +19,7 @@ We will be using the GitFlow branching model
 * Test - branches for experimenting safely on them
 
 # Naming conventions
-All temporarily branches must be in the format: `<category/reference/description-in-kebab-case>`
+All temporarily branches must be in the format: `<category/description-in-kebab-case>`
 ## Category
 The category references the type of development that the developer is going to do in the branch. It is based on the temporary branches.
 
@@ -28,19 +28,38 @@ Example:
 * Developer wants to fix bug in production - **hotfix** 
 * Developer wants to fix bug in development - **bugfix**
 
-## Issue
-The issue references the issue/user story/ticket number that is linked to whatever the developer is going to work on.
-
-Example: 
-* `feature/issue-123`
-* `bugfix/issue-235`
-
 ## Short description
-Get 
+The short description includes a short description what others should expect to see in the branch (short description of the user story/issue that is going to be implemented)
 
-Example: 
-* `feature/issue-123`
-* `bugfix/issue-235`
+Example:
+* `feature/two-factor-auth`
+* `bugfix/dark-mode-rework`
 
-More details:
+# Merging and Pull Requests
+Temporary branches will inevitably (unless cancelled) be merged in `development`. There MUST NOT be any direct merges to `main` from feature/bugfix/test etc. branches. There must be open a pull request for merging to `development`.
+
+## Pull requests
+Pull requests are mandatory for each feature (and the rest of temp branches) in order to be accepted in `development`. Each pull request must contain the following:
+
+### Title
+Short description of what is being introduced - 'Feature - Second factor authentication'
+
+### Description
+Reference the issue that this pull request will close. Details that the reviewer should know (or should be added to the documentation) before testing. 
+
+Part for "What should be tested". Checkboxes with short description of the functionality that should be tested.
+
+### Development
+Refer to the issue that this branch will close/is working on.
+
+### Reviewers
+Add all team members if not specifically stated otherwise during meeting, stand-up, etc.
+
+### Labels
+Match all labels of the issue it references. Add additional ones if you think that are necessary (technical debt, help wanted, etc.)
+
+### Milestone
+Match the milestone to the one of the issue. It refers to the sprint.
+
+# More details on branching model
 <img width="769" alt="image" src="https://github.com/v-stamenova/project-looney/assets/77020646/63e82c60-7d18-4c87-8bc4-8dc0a97787e1">
