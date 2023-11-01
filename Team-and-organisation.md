@@ -22,6 +22,9 @@
 | Friday | GW311 |
 
 ## Risk assessment
+* Everyone should know how everything works, so that if someone is sick we can continue working.
+* If someone won´t attend to school, they need to notify the team in advance.
+* If someone's laptop breaks, they will do pair-programming.
 
 # Sprint 1
 ## Roles
