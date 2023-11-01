@@ -32,7 +32,7 @@
 * Plan for the robot
 * App design (styling)
 
-![Sprint 11](https://github.com/Team-07-Looney/looney-general/assets/112822443/2db2d538-8125-4137-bdbc-f4226611483a)
+![Sprint 11111](https://github.com/Team-07-Looney/looney-general/assets/112822443/92480a35-7e82-492c-8af7-4a13532d636c)
 
 ## Schedule
 tbd
@@ -50,7 +50,6 @@ tbd
 * Connection between robot and app
 
 ![Sprint 22222222222](https://github.com/Team-07-Looney/looney-general/assets/112822443/de72ea8f-851e-4114-ad34-6660731b8dcb)
-
 
 ## Schedule
 tbd
