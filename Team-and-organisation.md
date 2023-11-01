@@ -37,7 +37,7 @@
 ## Schedule
 | Mon 13 | Tue 14 | Wed 15 | Thu 16 | Fri 17 | Mon 20 | Tue 21 | Wed 22 | Thu 23 | Fri 24 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sprint Planning 1 | Developing | Developing | _Elective Course_ | Developing | Developing | Testing 1 | Demo 1 | _Elective Course_ | Retro 1 |
+| Sprint Planning 1 | Developing | Developing | _Elective Course_ | IT Conference & Developing | Developing | Testing 1 | Developing | _Elective Course_ | Demo 1 & Retro 1 |
 
 # Sprint 2
 ## Roles
