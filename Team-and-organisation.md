@@ -8,6 +8,10 @@
 
 # Team Agreements
 ## Working hours
+* Stand-up: 10:00
+* Lunch: 12:00 - 13:00
+* End Work: 16:0
+
 ## Working place
 | Day | Room |
 | --- | ----------- |
