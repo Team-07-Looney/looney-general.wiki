@@ -31,6 +31,7 @@
 * Database plan
 * Plan for the robot
 * App design (styling)
+![Sprint 1](https://github.com/Team-07-Looney/looney-general/assets/112822443/574677f5-8535-404d-878c-67457fc8c9e1)
 
 ## Schedule
 tbd
@@ -46,6 +47,7 @@ tbd
 * First version of the robot
 * Habits functionality developed
 * Connection between robot and app
+![Sprint 2](https://github.com/Team-07-Looney/looney-general/assets/112822443/7eef6ec4-8717-4ffa-bebb-abbb8a7e9220)
 
 ## Schedule
 tbd
@@ -60,6 +62,7 @@ tbd
 ## Minimum viable product (Roadmap - MVP)
 * Robot final version - hardware and software wise
 * Mood tracker functionality developed
+![Sprint 3](https://github.com/Team-07-Looney/looney-general/assets/112822443/e8b016ac-53dd-40ed-bc45-edec3fe4a507)
 
 ## Schedule
 tbd
