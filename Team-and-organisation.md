@@ -37,7 +37,7 @@
 ## Schedule
 | Mon 13 | Tue 14 | Wed 15 | Thu 16 | Fri 17 | Mon 20 | Tue 21 | Wed 22 | Thu 23 | Fri 24 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Sprint Planning 1 | | | [Elective Course] | | | | | [Elective Course] | Retrospective 1 |
+| Sprint Planning 1 | | | _Elective Course_ | | | | | _Elective Course_ | Retrospective 1 |
 
 # Sprint 2
 ## Roles
