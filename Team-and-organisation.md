@@ -52,7 +52,8 @@ tbd
 ![Sprint 22222222222](https://github.com/Team-07-Looney/looney-general/assets/112822443/de72ea8f-851e-4114-ad34-6660731b8dcb)
 
 ## Schedule
-tbd
+| Mon 13 | Tue 14 | Wed 15 | Thu 16 | Fri 17 | Mon 20 | Tue 21 | Wed 22 | Thu 23 | Fri 24 |
+
 
 # Sprint 3
 ## Roles
