@@ -53,6 +53,13 @@ tbd
 
 ## Schedule
 | Mon 13 | Tue 14 | Wed 15 | Thu 16 | Fri 17 | Mon 20 | Tue 21 | Wed 22 | Thu 23 | Fri 24 |
+| Day | Room |
+| --- | ----------- |
+| Monday | GW311 |
+| Tuesday | GW307 |
+| Wednesday | GW308 |
+| Thursday | GW302 |
+| Friday | GW311 |
 
 
 # Sprint 3
