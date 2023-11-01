@@ -35,7 +35,7 @@
 ![Sprint 11111](https://github.com/Team-07-Looney/looney-general/assets/112822443/92480a35-7e82-492c-8af7-4a13532d636c)
 
 ## Schedule
-| Mon 13 | Tue 14 | Wed 15 | Thu 16 | Fri 17 | Mon 20 | Tue 21 | Wed 22 | Thu 23 | Fri 24 |
+| *NOV* Mon 13 | Tue 14 | Wed 15 | Thu 16 | Fri 17 | Mon 20 | Tue 21 | Wed 22 | Thu 23 | Fri 24 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint Planning 1 | Developing | Developing | _Elective Course_ | IT Conference & Developing | Developing | Testing 1 | Developing | _Elective Course_ | Demo 1 & Retro 1 |
 
@@ -54,7 +54,7 @@
 ![Sprint 22222222222](https://github.com/Team-07-Looney/looney-general/assets/112822443/de72ea8f-851e-4114-ad34-6660731b8dcb)
 
 ## Schedule
-| Mon 27 | Tue 28 | Wed 29 | Thu 30 | Fri 1 | Mon 4 | Tue 5 | Wed 6 | Thu 7 | Fri 8 |
+| *NOV* Mon 27 | Tue 28 | Wed 29 | Thu 30 | *DEC* Fri 1 | Mon 4 | Tue 5 | Wed 6 | Thu 7 | Fri 8 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint Planning 2 | Developing | Developing | _Elective Course_ | Developing | Developing | Testing 2 | Developing | _Elective Course_ | Demo 2 & Retro 2 |
 
@@ -71,6 +71,6 @@
 ![Sprint 3](https://github.com/Team-07-Looney/looney-general/assets/112822443/e8b016ac-53dd-40ed-bc45-edec3fe4a507)
 
 ## Schedule
-| Mon 11 | Tue 12 | Wed 13 | Thu 14 | Fri 15 | Mon 18 | Tue 19 | Wed 20 | Thu 21 | Fri 22 | Mon 8 | Tues 9 | Wed 10 | Thu 11 | Fri 12 |
+| *DEC* Mon 11 | Tue 12 | Wed 13 | Thu 14 | Fri 15 | Mon 18 | Tue 19 | Wed 20 | Thu 21 | Fri 22 | *JAN* Mon 8 | Tues 9 | Wed 10 | Thu 11 | Fri 12 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint Planning 3 | Developing | Developing | _Elective Course_ | Developing | Developing | Developing | Developing | _Elective Course_ | Developing | Developing | Developing | Testing 3 | _Elective Course_ | Demo 3 & Retro |
