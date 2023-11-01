@@ -10,7 +10,7 @@
 ## Working hours
 * Stand-up: 10:00
 * Lunch: 12:00 - 13:00
-* End Work: 16:0
+* End Work: 16:00
 
 ## Working place
 | Day | Room |
