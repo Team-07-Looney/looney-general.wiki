@@ -72,5 +72,5 @@
 
 ## Schedule
 | Mon 11 | Tue 12 | Wed 13 | Thu 14 | Fri 15 | Mon 18 | Tue 19 | Wed 20 | Thu 21 | Fri 22 | Mon 8 | Tues 9 | Wed 10 | Thu 11 | Fri 12 |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Sprint Planning 3 | Developing | Developing | _Elective Course_ | Developing | Developing | Developing | Developing | _Elective Course_ | Developing | Developing | Developing | Testing 3 | _Elective Course_ | Demo 3 & Retro |
