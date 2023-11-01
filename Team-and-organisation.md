@@ -35,7 +35,9 @@
 ![Sprint 11111](https://github.com/Team-07-Looney/looney-general/assets/112822443/92480a35-7e82-492c-8af7-4a13532d636c)
 
 ## Schedule
-tbd
+| Mon 13 | Tue 14 | Wed 15 | Thu 16 | Fri 17 | Mon 20 | Tue 21 | Wed 22 | Thu 23 | Fri 24 |
+| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
+| Sprint Planning 1 | | | [Elective Course] | | | | | [Elective Course] | Retrospective 1 |
 
 # Sprint 2
 ## Roles
@@ -52,13 +54,6 @@ tbd
 ![Sprint 22222222222](https://github.com/Team-07-Looney/looney-general/assets/112822443/de72ea8f-851e-4114-ad34-6660731b8dcb)
 
 ## Schedule
-| Mon 13 | Tue 14 | Wed 15 | Thu 16 | Fri 17 | Mon 20 | Tue 21 | Wed 22 | Thu 23 | Fri 24 |
-| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Monday | GW311 |
-| Tuesday | GW307 |
-| Wednesday | GW308 |
-| Thursday | GW302 |
-| Friday | GW311 |
 
 
 # Sprint 3
