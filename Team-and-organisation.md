@@ -31,6 +31,7 @@
 * Database plan
 * Plan for the robot
 * App design (styling)
+
 ![Sprint 11](https://github.com/Team-07-Looney/looney-general/assets/112822443/2db2d538-8125-4137-bdbc-f4226611483a)
 
 ## Schedule
@@ -47,6 +48,7 @@ tbd
 * First version of the robot
 * Habits functionality developed
 * Connection between robot and app
+
 ![Sprint 2](https://github.com/Team-07-Looney/looney-general/assets/112822443/b6b82559-52b6-4257-9eef-1a66e7caa61c)
 
 ## Schedule
