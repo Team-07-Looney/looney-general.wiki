@@ -47,7 +47,7 @@ tbd
 * First version of the robot
 * Habits functionality developed
 * Connection between robot and app
-![Sprint 2](https://github.com/Team-07-Looney/looney-general/assets/112822443/7eef6ec4-8717-4ffa-bebb-abbb8a7e9220)
+![Sprint 2222](https://github.com/Team-07-Looney/looney-general/assets/112822443/9ab6b99d-9091-46c9-8962-31cf6f29fdce)
 
 ## Schedule
 tbd
