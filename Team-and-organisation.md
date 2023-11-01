@@ -2,7 +2,7 @@
 * **Valeria Stamenova** - [v-stamenova](https://github.com/v-stamenova) - _strength: backend and database / weakness: frontend_
 * **Ihor Novikov** - [IGORnvk](https://github.com/IGORnvk) - _strength: frontend and backend / weakness: team work, collaboration, xd and speach_
 * **Jessica Dinova** - [JessicaDinova](https://github.com/JessicaDinova) - _strength: front end / weakness: research and java_
-* **Ana Faraco** - [anafaraco01](https://github.com/anafaraco01) - _strength: backend, team work and quick learning / weakness: design and research_
+* **Ana Rivera Faraco** - [anafaraco01](https://github.com/anafaraco01) - _strength: backend, team work and quick learning / weakness: design and research_
 * **Laura Birau** - [LauraBirau](https://github.com/LauraBirau) - _strength: logic and backend / weakness: frontend_
 * **Daniel Bartha** - [DanielBartha](https://github.com/DanielBartha) - _strength: research / weakness: database and logic_
 
@@ -31,7 +31,7 @@
 * Database plan
 * Plan for the robot
 * App design (styling)
-![Sprint 1](https://github.com/Team-07-Looney/looney-general/assets/112822443/574677f5-8535-404d-878c-67457fc8c9e1)
+![Sprint 11](https://github.com/Team-07-Looney/looney-general/assets/112822443/2db2d538-8125-4137-bdbc-f4226611483a)
 
 ## Schedule
 tbd
@@ -47,7 +47,7 @@ tbd
 * First version of the robot
 * Habits functionality developed
 * Connection between robot and app
-![Sprint 2222](https://github.com/Team-07-Looney/looney-general/assets/112822443/9ab6b99d-9091-46c9-8962-31cf6f29fdce)
+![Sprint 2](https://github.com/Team-07-Looney/looney-general/assets/112822443/b6b82559-52b6-4257-9eef-1a66e7caa61c)
 
 ## Schedule
 tbd
