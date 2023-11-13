@@ -4,7 +4,7 @@ Project Looney is a project for the UVC course. You can find more details over [
 
 The following document will contain information on the team and organization, set up - structure, current situation, branching model and rules, GitHub actions workflows and the backlog.
 ### Authors
-* **Ana Faraco** - [anafaraco01](https://github.com/anafaraco01)
+* **Ana Rivera Faraco** - [anafaraco01](https://github.com/anafaraco01)
 * **Valeria Stamenova** - [v-stamenova](https://github.com/v-stamenova)
 * **Ihor Novikov** - [IGORnvk](https://github.com/IGORnvk)
 * **Jessica Dinova** - [JessicaDinova](https://github.com/JessicaDinova)
