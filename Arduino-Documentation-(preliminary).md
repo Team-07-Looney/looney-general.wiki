@@ -12,11 +12,13 @@ Features:
 CPU:
 
 The CPU is the brain of the microcontroller responsible for executing instructions.
+
 In Arduino boards, the CPU is usually based on the AVR architecture (e.g., ATmega series) or ARM architecture (e.g., SAMD series). The CPU's clock speed determines how fast it can execute instructions.
 
 Oscillators:
 
 Oscillators provide the clock signal to synchronize the operations of the microcontroller.
+
 Arduino boards typically have a crystal oscillator or a ceramic resonator to generate a stable clock signal. The clock frequency affects the execution speed of the program and the accuracy of time-related functions.
 
 SRAM (Static Random Access Memory):
@@ -28,11 +30,13 @@ SRAM (Static Random Access Memory):
 EEPROM (Electrically Erasable Programmable Read-Only Memory):
 
 EEPROM is non-volatile memory that retains data even when the power is turned off.
+
 Arduino boards often have a small amount of EEPROM for storing data that needs to be preserved between power cycles, such as configuration settings or calibration values. It allows for data to be written and rewritten, but the process is slower compared to other types of memory.
 
 Timers:
 
 Timers are essential for time-related operations and creating delays.
+
 Arduino microcontrollers come with built-in timers/counters that can be used for various purposes, such as generating PWM signals, measuring time intervals, or triggering events at regular intervals. These timers are crucial for controlling the timing of your program and interfacing with external devices.
 
 
@@ -62,23 +66,33 @@ Setup - runs once on startup or reset
 Loop - runs continuously to react to devices and/or changes to the program
 
 4.Servo motor library
+
 Usage
+
 This library allows an Arduino board to control RC (hobby) servo motors. Servos have integrated gears and a shaft that can be precisely controlled. Standard servos allow the shaft to be positioned at various angles, usually between 0 and 180 degrees. Continuous rotation servos allow the rotation of the shaft to be set to various speeds.
 The Servo library supports up to 12 motors on most Arduino boards and 48 on the Arduino Mega. On boards other than the Mega, use of the library disables analogWrite() (PWM) functionality on pins 9 and 10, whether or not there is a Servo on those pins.
+
 To use this library:
 #include <Servo.h>
+
 Circuit
+
 Servo motors have three wires: power, ground, and signal. The power wire is typically red, and should be connected to the 5V pin on the Arduino board. The ground wire is typically black or brown and should be connected to a ground pin on the Arduino board. The signal pin is typically yellow, orange or white and should be connected to a digital pin on the Arduino board. Note that servos draw considerable power, so if you need to drive more than one or two, you’ll probably need to power them from a separate supply (i.e. not the 5V pin on your Arduino). Be sure to connect the grounds of the Arduino and external power supply together.
+
 Examples
 [Knob](https://www.arduino.cc/en/Tutorial/Knob): control the shaft of a servo motor by turning a potentiometer
+
 [Sweep](https://www.arduino.cc/en/Tutorial/LibraryExamples/Sweep): sweeps the shaft of a servo motor back and forth
+
 Methods
+
 [attach()](https://www.arduino.cc/reference/en/libraries/servo/attach)
 [write()](https://www.arduino.cc/reference/en/libraries/servo/write)
 [writeMicroseconds()](https://www.arduino.cc/reference/en/libraries/servo/writemicroseconds)
 [read()](https://www.arduino.cc/reference/en/libraries/servo/read)
 [attached()](https://www.arduino.cc/reference/en/libraries/servo/attached)
 [detach()](https://www.arduino.cc/reference/en/libraries/servo/detach)
+
 5.Adafruit LiquidCrystal library - https://github.com/adafruit/Adafruit_LiquidCrystal
 Used for controlling complex LCD screens.
 
