@@ -160,7 +160,7 @@ Timing:
 
 The class is relatively fast, making it useful for controlling systems which need a high refresh rate. The table below records the approximate times taken by a variety of micro-controllers to run the main functions of the class. The results show that using an Arduino Uno at an update rate of 100Hz, the class should be able to control up to 30 servo motors before slowing down. The Arduino Uno and Pro Mini both use the same ATmega 328P micro-processor, which explains why their speed is identical:
 
-
+![image](https://github.com/Team-07-Looney/looney-general/assets/112715258/72062d09-6f06-4ee9-87a3-de91e279de23)
 
 Multisim Software - to simulate circuit (https://www.multisim.com)
 
