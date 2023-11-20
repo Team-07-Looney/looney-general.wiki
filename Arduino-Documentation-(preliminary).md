@@ -153,14 +153,14 @@ void setup() {
 
 void loop() {
     // Move to 180° in steps of 1°
-    *for (pos = 0; pos <= 180; pos += 1) {
-       * myservo.write(pos);
-       * delay(15);
-    }*
+    for (pos = 0; pos <= 180; pos += 1) {
+        myservo.write(pos);
+        delay(15);
+    }
     // Move back to 0° in steps of 1°
-    *for (pos = 180; pos >= 0; pos -= 1) {
-       * myservo.write(pos);
-       * delay(15);
+    for (pos = 180; pos >= 0; pos -= 1) {
+        myservo.write(pos);
+        delay(15);
     }
 }
 
