@@ -122,7 +122,7 @@ Most servo motors can only turn up to 180°. This limitation is caused by the po
 When you send a new position command to the servo motor, it quickly jumps to the target position at maximum speed (see Example 1). While this is very simple to program, it is only useful in a small number of applications where the speed of the motion doesn’t matter. For example, if you are trying to control a humanoid robot, you want to joints to move slowly and smoothly, rather than creating a robot which wildly flails its arms around! To get around this limitation, most programs split the movement down into small steps, which get sent to the servo motor individually over time. This is how the standard “Sweep” servo example sketch works (see Example 2). The code splits the movement into smaller but equal steps, making the servo move at a constant slower speed.
 
 Example 1:
-
+```
 // Include servo library
 #include <Servo.h>
 Servo myservo;
@@ -140,9 +140,9 @@ void loop() {
     myservo.write(0);
     delay(2700);
 }
-
+```
 Example 2:
-
+```
 #include <Servo.h>
 Servo myservo;
 int pos = 0; 
@@ -163,7 +163,7 @@ void loop() {
         delay(15);
     }
 }
-
+```
 Timing:
 
 The class is relatively fast, making it useful for controlling systems which need a high refresh rate. The table below records the approximate times taken by a variety of micro-controllers to run the main functions of the class. The results show that using an Arduino Uno at an update rate of 100Hz, the class should be able to control up to 30 servo motors before slowing down. The Arduino Uno and Pro Mini both use the same ATmega 328P micro-processor, which explains why their speed is identical:
