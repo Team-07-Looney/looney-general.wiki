@@ -104,6 +104,7 @@ Application Context: An array variable like tagsArray holding keywords such as "
 **4. Category:**
 
 Definition: A variable representing the broader classification or category of a resource.
+
 Application Context: A variable like resourceCategory with values such as "mindfulnessExercises," "communityActivities," or "moodTrackingTools."
 
 **5. Author/Creator:**
