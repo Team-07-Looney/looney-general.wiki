@@ -1,10 +1,10 @@
 # Tables of content
-1. JSON Web Token (JWT)
-2. Structure
-3. Registration
-4. Login
-5. Protected routes
-6. Authenticate the user
+1. [JSON Web Token (JWT)](#json-web-token)
+2. [Structure](#structure)
+3. [Registration](#registration)
+4. [Login](#login)
+5. [Protected routes](#protected-routes)
+6. [Authenticate the user](#authenticate-the-user)
 
 # JSON Web Token
 The current authentication of Looney is based on the JSON Web Token (JWT).
