@@ -1,3 +1,11 @@
+# Tables of content
+1. JSON Web Token (JWT)
+2. Structure
+3. Registration
+4. Login
+5. Protected routes
+6. Authenticate the user
+
 # JSON Web Token
 The current authentication of Looney is based on the JSON Web Token (JWT).
 > JSON Web Token (JWT) is an open standard ([RFC 7519](https://tools.ietf.org/html/rfc7519)) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. The JWT consists of three parts - header, payload and signature. You can learn more about it [over here in the JWT documentation](https://jwt.io/introduction).
@@ -32,6 +40,7 @@ Using the email provided, the API gateway will send another request the the user
 
 After receiving 200 and the data, the gateway will then proceed to create a new JWT. After creating it, the gateway will return response with status 200 to the client (Svelte frontend) with response body containing the token.
 
+## Setting Credential cookie
 The frontend is then responsible to set up the cookie with the JWT credentials. Example from the `register/+page.server.js`
 ```
       const data = await axios.post('http://localhost:3011/register', {
@@ -54,3 +63,46 @@ The frontend is then responsible to set up the cookie with the JWT credentials. 
 So the registration flow goes something like this
 
 <img width="1000" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/27f0faad-6df2-4474-b166-637e67eacad2">
+
+# Login
+When the user is logging in the system a request (from the Svelte frontend) is being sent to the API Gateway with the credentials the user gave just like in the registering. 
+
+In the API Gateway then sends a request to the users microservice to retrieve the user record with the given email. If the email is not a valid user email error is returned.
+
+Then after the gateway receives the user from the microservice, it runs a check on the passwords, the encrypted one from the database and the one provided by the input. If they don't match an error is sent.
+
+If the passwords match then a token is generated for the user, and then that token is sent in the response body from the gateway to the frontend. Then within the frontend the cookie has to be set again.
+
+<img width="1000" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/430990be-625b-4ffb-818e-efbecdfff71e">
+
+# Protected routes
+Since all request towards the microservices should go through the API Gateway, in the gateway a custom middleware is created - `requireAuth`. In order to protect a route to only authenticated users, you should put that middleware in the gateway `routes/index.js` when you are declaring the route.
+```
+router.use('/habits', cors(), requireAuth, habitProxy);
+```
+
+## Middleware
+The request first goes through the `requireAuth` middleware in the API Gateway before continuing its journey to the next step. In that middleware it is  checked if 1) the request has authentication header; 2) the authentication header contains a JWT; 3) if the JWT token is valid. If either of the following fails, the middleware considers the request unauthorised and blocks the access to the next step of the request and returns 401.
+
+# Authenticate the user
+With these in mind, if you carefully followed so far you would notice that the cookie is being stored in the browser, therefore the API gateway has no idea about it. In order to "authenticate the user" so that the API Gateway doesn't cut off the request you need to send an authentication header with your request to the API gateway. 
+
+This would imply that first you need to retrieve the cookie with key `jwt`, then set header in the request - `Authorization: 'Bearer ${jwt}'`. Just like in the example below. 
+```
+async ({ cookies }) => {
+  try {
+    const jwt = cookies.get('jwt');
+
+    const response = await axios.get('http://localhost:3011/habits', {
+      headers: {
+        'Authorization': `Bearer ${jwt}`
+      }
+    });
+
+  } catch (error) {
+    if (error.response.status == 401) {
+      throw redirect(302, '/login');
+    }
+  }
+};
+```
