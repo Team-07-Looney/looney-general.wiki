@@ -52,6 +52,7 @@ The following document will contain information on the team and organization, se
 * Full microservice architecture plan
 * Database plan
 * Plan for the robot
+* Habits functionality developed
 * App design (styling)
 
 ![Sprint 11111](https://github.com/Team-07-Looney/looney-general/assets/112822443/92480a35-7e82-492c-8af7-4a13532d636c)
@@ -63,15 +64,15 @@ The following document will contain information on the team and organization, se
 
 ### Sprint 2
 #### Roles
-* **Team Coach**: tbc
-* **Tracker**: tbc
-* **On-site Customer**: tbc
-* **Developers**: tbc
+* **Team Coach**: Valeria
+* **Tracker**: Jessica
+* **On-site Customer**: Laura
+* **Developers**: Daniel, Ana, Ihor
 
 #### Minimum viable product (Roadmap - MVP)
-* First version of the robot
-* Habits functionality developed
+* First connection between app and robot + align Arduino with specific task
 * Connection between robot and app
+* Moods microservice with my moods and vents
 
 ![Sprint 22222222222](https://github.com/Team-07-Looney/looney-general/assets/112822443/de72ea8f-851e-4114-ad34-6660731b8dcb)
 
@@ -89,7 +90,8 @@ The following document will contain information on the team and organization, se
 
 #### Minimum viable product (Roadmap - MVP)
 * Robot final version - hardware and software wise
-* Mood tracker functionality developed
+* Mood tracker fully functionality developed
+* Finalize design for the final release
 ![Sprint 3](https://github.com/Team-07-Looney/looney-general/assets/112822443/e8b016ac-53dd-40ed-bc45-edec3fe4a507)
 
 #### Schedule
