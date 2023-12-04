@@ -70,9 +70,10 @@ The following document will contain information on the team and organization, se
 * **Developers**: Daniel, Ana, Ihor
 
 #### Minimum viable product (Roadmap - MVP)
-* First connection between app and robot + align Arduino with specific task
-* Connection between robot and app
+* Align Arduino with specific task
+* First connection between robot and app
 * Moods microservice with my moods and vents
+* Improving habit feature based on given feedback
 
 ![Sprint 22222222222](https://github.com/Team-07-Looney/looney-general/assets/112822443/de72ea8f-851e-4114-ad34-6660731b8dcb)
 
