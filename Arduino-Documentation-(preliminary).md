@@ -173,3 +173,42 @@ The class is relatively fast, making it useful for controlling systems which nee
 Multisim Software - to simulate circuit (https://www.multisim.com)
 
 Eagle Software - to design circuit board (more research needed)
+
+Connection to web server:
+https://docs.arduino.cc/tutorials/uno-r4-wifi/wifi-examples - Web client section
+
+[Example](https://github.com/arduino/ArduinoCore-renesas/blob/main/libraries/WiFiS3/examples/WiFiWebClient/WiFiWebClient.ino) of how to connect to some host (google.com in this case): 
+
+GET request to the host:
+```c++
+Serial.println("\nStarting connection to server...");
+  // if you get a connection, report back via serial:
+  if (client.connect(server, 80)) {
+    Serial.println("connected to server");
+    // Make a HTTP request:
+    client.println("GET /search?q=arduino HTTP/1.1");
+    client.println("Host: www.google.com");
+    client.println("Connection: close");
+    client.println();
+  }
+```
+
+Read the response:
+```c++
+/* just wrap the received data up to 80 columns in the serial print*/
+/* -------------------------------------------------------------------------- */
+void read_response() {
+/* -------------------------------------------------------------------------- */  
+  uint32_t received_data_num = 0;
+  while (client.available()) {
+    /* actual data reception */
+    char c = client.read();
+    /* print data to serial port */
+    Serial.print(c);
+    /* wrap data to 80 columns*/
+    received_data_num++;
+    if(received_data_num % 80 == 0) { 
+      Serial.println();
+    }
+  }
+```
