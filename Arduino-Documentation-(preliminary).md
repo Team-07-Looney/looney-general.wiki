@@ -214,4 +214,5 @@ void read_response() {
 ```
 
 Resource:
-Servo Motor Video: https://www.youtube.com/watch?v=8Q8W5RzEscM&ab_channel=ElectronicsStuff
+Servo Motor Connection Video: https://www.youtube.com/watch?v=8Q8W5RzEscM&ab_channel=ElectronicsStuff
+This might be an Insight for the WiFi: https://www.youtube.com/watch?v=EYrEjC3QEew&ab_channel=MakerTutor
