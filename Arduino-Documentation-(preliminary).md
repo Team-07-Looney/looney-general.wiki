@@ -212,3 +212,6 @@ void read_response() {
     }
   }
 ```
+
+Resource:
+Servo Motor Video: https://www.youtube.com/watch?v=8Q8W5RzEscM&ab_channel=ElectronicsStuff
