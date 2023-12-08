@@ -348,3 +348,4 @@ jobs:
 88. As a developer, I want to identify and integrate external APIs or services that can provide social activity recommendations and mental health resources, such as local event databases or mental health articles.
 89. As a developer, I want to maintain version control using a Git repository, enabling the team to collaborate efficiently and track changes to the codebase.
 90. As a developer, I want to design a microservice structure so that I can manage and maintain my code better.
+91. As a user, I want to have a page where I can either see my past data, my vents and input a new feeling, so that I can get a better experience.
