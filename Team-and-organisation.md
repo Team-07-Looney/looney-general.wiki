@@ -48,10 +48,10 @@
 
 # Sprint 2
 ## Roles
-* **Team Coach**: tbc
-* **Tracker**: tbc
-* **On-site Customer**: tbc
-* **Developers**: tbc
+* **Team Coach**: Valeria (Back-up Ihor)
+* **Tracker**: Jessica (Back-up Ana)
+* **On-site Customer**: Laura (Back-up Daniel)
+* **Developers**: Ana, Ihor and Daniel
 
 ## Minimum viable product (Roadmap - MVP)
 * First version of the robot
