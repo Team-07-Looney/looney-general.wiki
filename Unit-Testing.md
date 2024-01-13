@@ -67,6 +67,7 @@ export async function refreshTestingDatabase() {
 }
 ```
 _**Don't copy paste blindly, if the database doesn't have a centralized command that creates all tables, await the creation of the tables one by one**_
+
 4. Does this piece of code look familiar? 
 ```
 export async function openDatabaseConnection() {
