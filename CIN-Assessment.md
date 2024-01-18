@@ -58,10 +58,24 @@ Short-lived branches (or directly commit) to a single branch called trunk, main,
 
 # 2. Pipelines/Actions
 ## 1.1 A suitable development pipeline is chosen for the application
-???
+<img width="198" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/352389a9-fe13-4a9e-9d83-3d9de4d9eaa7">
 
 ## 1.2 The build process is automatically triggered on push
+See above - 1.1 A suitable development pipeline is chosen for the application
 
-<img width="198" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/2e9be522-d132-481c-a723-114ad80be7f0">
+## 2.1 Developers are informed when a build fails
+<img width="517" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/22edd983-27d3-4a45-ad2c-5a45d6a40932">
 
+## 2.2 The development pipeline produces working software
+??? Working on it
 
+## 2.3 The operation of the pipeline is made clear by means of a UML sequence diagram
+Depends on 2.2
+
+## 2.4 (Containerization is applied) The software code is packaged, tested and deployed with all the required dependencies e.g. using Docker
+Refer to the .yml and the documentation that needs to be updated
+
+## 3.1 Environmental parameters are managed separately
+Show that each container has a .env example and that unit testing sets the node env to testing for example
+
+# 3. Releasing
