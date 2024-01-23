@@ -149,3 +149,9 @@ Sprint 3:
 
 Sprint 3 release specifically:
 ![image](https://github.com/Team-07-Looney/looney-general/assets/71547534/2561134b-e56c-4245-b342-6b1463f36ca2)
+
+# 4. Testing
+## 1.1 Unit tests are executed locally inside of IDE
+## 2.1 Unit tests are automatically executed inside the development pipeline
+## 2.2 A linter is added to the pipeline and adjusted in accordance to the teams coding standards
+## 3.1 Every sprint, the code coverage is increased, proven with output of metric tools
