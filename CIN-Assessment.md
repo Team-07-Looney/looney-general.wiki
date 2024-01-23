@@ -117,9 +117,18 @@ At the end of each sprint, we made a release (see 1.1) and held a user testing s
 ## 2.3 The backlog contains more than 90 items
 <img width="500" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/9ad47b79-9c5a-4a6e-a425-387b5a9fd588">
 
-## 2.4 The new software is tested locally
+## 2.4 The new software is tested locally (system test)
+On every pull request we specify testing path that should be followed by a person who will review this PR. For instance, here is a PR that introduces a new Feature - Map. A testing path in a form of task list was added and followed by the reviewer:
+<img width="900" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/1f50f60d-04f3-469c-bf1f-dd48aca46d51">
+
 ## 2.5 A release has been rolled-back to an earlier stable version
+<img width="800" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/d15c4992-9c1d-4025-945f-c335d22202fb">
+
 ## 2.6 A hotfix release has been realized
+<img width="800" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/db7e35cc-e291-4827-b1c1-ed33873f8ff2">
+
 ## 2.7 Project documentation is updated for every release (to support onboarding a new developer/tester)
 ## 2.8 The new software is tested with the end user (acceptance test)
+As was mentioned in 1.4, we held a testing session every sprint with our end users. Besides finding out new bugs, we would ask testers if the application was appealing for them (from design perspective, functionality, overall feelings etc. Check the image from 1.4 for detailed feedback that we got).
 ## 3.1 A (release schedule) planning is made for the long run, co-ordinated with the end user and developers
+
