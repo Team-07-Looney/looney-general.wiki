@@ -126,9 +126,26 @@ On every pull request we specify testing path that should be followed by a perso
 
 ## 2.6 A hotfix release has been realized
 <img width="800" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/db7e35cc-e291-4827-b1c1-ed33873f8ff2">
+<img width="800" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/5b3c22c6-c993-4766-a2a9-2ea7e1f5e18e">
 
 ## 2.7 Project documentation is updated for every release (to support onboarding a new developer/tester)
 ## 2.8 The new software is tested with the end user (acceptance test)
 As was mentioned in 1.4, we held a testing session every sprint with our end users. Besides finding out new bugs, we would ask testers if the application was appealing for them (from design perspective, functionality, overall feelings etc. Check the image from 1.4 for detailed feedback that we got).
 ## 3.1 A (release schedule) planning is made for the long run, co-ordinated with the end user and developers
+A picture of full roadmap is too big, so it will be separated by sprints.
 
+
+Sprint 1:
+![image](https://github.com/Team-07-Looney/looney-general/assets/71547534/302ef7cd-ba66-4bca-847f-bdf89df0799e)
+
+
+Sprint 2: 
+![image](https://github.com/Team-07-Looney/looney-general/assets/71547534/86ef29ef-8c88-4f1b-810f-98f6a2859ce4)
+
+
+Sprint 3:
+![image](https://github.com/Team-07-Looney/looney-general/assets/71547534/9359be33-f51e-496b-a416-80f8a56be16b)
+
+
+Sprint 3 release specifically:
+![image](https://github.com/Team-07-Looney/looney-general/assets/71547534/2561134b-e56c-4245-b342-6b1463f36ca2)
