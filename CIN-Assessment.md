@@ -67,10 +67,12 @@ See above - 1.1 A suitable development pipeline is chosen for the application
 <img width="517" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/22edd983-27d3-4a45-ad2c-5a45d6a40932">
 
 ## 2.2 The development pipeline produces working software
-??? Working on it
+[Building pipeline](https://github.com/Team-07-Looney/looney-general/blob/development/.github/workflows/build.yml) - ran every time there is a push
+
+[Release pipeline - publishing to dockerhub](https://github.com/Team-07-Looney/looney-general/blob/development/.github/workflows/publish.yml) - ran every time there is a release (aka merge with main)
 
 ## 2.3 The operation of the pipeline is made clear by means of a UML sequence diagram
-Depends on 2.2
+![image](https://github.com/Team-07-Looney/looney-general/assets/77020646/36a57665-fbc9-4889-9a2d-4b4c2cfc541f)
 
 ## 2.4 (Containerization is applied) The software code is packaged, tested and deployed with all the required dependencies e.g. using Docker
 Refer to the .yml and the documentation that needs to be updated
