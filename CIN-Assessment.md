@@ -79,3 +79,47 @@ Refer to the .yml and the documentation that needs to be updated
 Show that each container has a .env example and that unit testing sets the node env to testing for example
 
 # 3. Releasing
+## 1.1 The software is released to the end user
+<img width="750" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/9fc87ee1-72d8-4741-b831-e8deaffd32a3">
+
+## 1.2 Every release is based on well formatted user stories
+We have a list of issues for every sprint:
+
+
+<img width="750" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/c35dd2e8-e876-4d76-8990-a29fb6233832">
+
+
+For every issue, we have a complete user story in the description: 
+
+
+<img width="900" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/15eeaad0-e9bc-4be4-be7a-6e8d4de0275c">
+
+## 1.3 A sprint planning is being held, and a sprint planning is made
+At the beginning of every sprint (usually on Mondays), we held a sprint planning meeting where we would decide what user stories are going to be developed in upcoming sprint and assign them to each of us equally:
+
+
+<img width="400" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/b946a9b1-2264-4fec-a572-da29db941b52">
+
+
+At the end of every sprint plan meeting, we would come up with a roadmap that looks like this (our plan for 2nd sprint):
+<img width="900" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/f404a611-fe8d-4b5f-abf0-d20858ff7eae">
+
+
+## 1.4 The new software is smoke tested
+At the end of each sprint, we made a release (see 1.1) and held a user testing session with different potential users, who were mainly HZ students from other studies. Every time we prepared a test plan, which we followed throughout testing. During these sessions, users would sometimes encounter minor bugs or issues that we thorougly documented and fixed in the following sprint:
+
+
+<img width="500" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/97e2dc88-2d08-4600-bb4c-f78df949b37c">
+
+
+## 2.1 A feature release has been realized
+## 2.2 An overview exists of all released user stories (and in which release)
+## 2.3 The backlog contains more than 90 items
+<img width="500" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/9ad47b79-9c5a-4a6e-a425-387b5a9fd588">
+
+## 2.4 The new software is tested locally
+## 2.5 A release has been rolled-back to an earlier stable version
+## 2.6 A hotfix release has been realized
+## 2.7 Project documentation is updated for every release (to support onboarding a new developer/tester)
+## 2.8 The new software is tested with the end user (acceptance test)
+## 3.1 A (release schedule) planning is made for the long run, co-ordinated with the end user and developers
