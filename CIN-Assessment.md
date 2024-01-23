@@ -113,7 +113,22 @@ At the end of each sprint, we made a release (see 1.1) and held a user testing s
 
 
 ## 2.1 A feature release has been realized
+<img width="509" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/c62d06ab-f7b2-40b2-b46b-9a51516107b1">
+
+
 ## 2.2 An overview exists of all released user stories (and in which release)
+Every issues contains a user story in its description. Issues are linked to milestones per every sprint. At the end of every sprint - release is made. For, example here is the done list of issues for the sprint 3:
+
+
+![image](https://github.com/Team-07-Looney/looney-general/assets/71547534/5e7592ea-91ab-4fde-94a8-21708ebb1ab2)
+
+
+That means that these issues were included in sprint 3 release and user stories can be checked just by looking at the description of a particular issue:
+
+
+<img width="800" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/38885af5-cf2a-4c5c-b1c0-266c84bef326">
+
+
 ## 2.3 The backlog contains more than 90 items
 <img width="500" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/9ad47b79-9c5a-4a6e-a425-387b5a9fd588">
 
@@ -152,6 +167,12 @@ Sprint 3 release specifically:
 
 # 4. Testing
 ## 1.1 Unit tests are executed locally inside of IDE
+Example of executing unit tests of Users MS:
+
+
+![image](https://github.com/Team-07-Looney/looney-general/assets/71547534/f63d9770-061a-4f9a-a8fb-904872128cc2)
+
 ## 2.1 Unit tests are automatically executed inside the development pipeline
+
 ## 2.2 A linter is added to the pipeline and adjusted in accordance to the teams coding standards
 ## 3.1 Every sprint, the code coverage is increased, proven with output of metric tools
