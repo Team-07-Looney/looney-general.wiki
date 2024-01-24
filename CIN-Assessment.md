@@ -84,6 +84,11 @@ Refer to the .yml and the documentation that needs to be updated
 
 ## 3.1 Environmental parameters are managed separately
 Show that each container has a .env example and that unit testing sets the node env to testing for example
+[Environment secrets](https://github.com/Team-07-Looney/looney-general/settings/secrets/actions)
+
+Environment settings
+<img width="468" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/b40a0a00-581a-4355-bf4b-948b51593151">
+
 
 # 3. Releasing
 ## 1.1 The software is released to the end user
