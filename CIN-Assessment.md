@@ -184,7 +184,14 @@ Example of executing unit tests of Users MS:
 
 ## 2.2 A linter is added to the pipeline and adjusted in accordance to the teams coding standards
 [Linting workflow](https://github.com/Team-07-Looney/looney-general/blob/development/.github/workflows/eslint-check.yml)
+[ESLint config](https://github.com/Team-07-Looney/looney-general/blob/main/backend/users/code/.eslintrc.json)
 
 ## 3.1 Every sprint, the code coverage is increased, proven with output of metric tools
-- Sprint 1 - no coverage
-- Sprint 2 - MS Users 88% coverage:
+### Sprint 1 - 0% coverage throughout all microservices
+
+### Sprint 2 - MS Users 57% coverage:
+<img width="499" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/abe23de7-59f8-4391-9fab-4862bbe22f08">
+
+### Sprint 3 - MS Users 88% coverage | MS Moods 67% coverage
+<img width="302" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/6b8c6afc-8547-4ebb-a769-c21c2284a25d">
+
