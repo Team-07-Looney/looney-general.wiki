@@ -195,3 +195,5 @@ Example of executing unit tests of Users MS:
 ### Sprint 3 - MS Users 88% coverage | MS Moods 67% coverage
 <img width="302" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/6b8c6afc-8547-4ebb-a769-c21c2284a25d">
 
+## 3.2 An advanced static code analysis tool is run by the CI pipeline reporting code metrics such as: code smells, cyclomatic complexity, code coverage
+<img width="695" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/a33e8f7a-52d2-4eea-be16-2d6bfd453736">
