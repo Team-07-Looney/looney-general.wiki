@@ -45,6 +45,11 @@ Since `main` acts as a release, every time `development` is merged in `main`, th
 
 <img width="509" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/c62d06ab-f7b2-40b2-b46b-9a51516107b1">
 
+## 2.4 The branching model supports a hotfix scenario (on released software)
+![image](https://github.com/Team-07-Looney/looney-general/assets/77020646/ce65bea7-9a2e-47e9-92a3-bb9093bc867a)
+![image](https://github.com/Team-07-Looney/looney-general/assets/77020646/8c3db2c2-5603-496b-b6ef-5e17aa8c3760)
+![image](https://github.com/Team-07-Looney/looney-general/assets/77020646/e9a027a8-e04a-4eb0-81cd-ca94159c30e4)
+
 ## 3.1 Other branching models/workflows are useful as well but did not fit the teams way of working (elaborate on the differences)
 
 ### Classic GitFlow
@@ -175,6 +180,11 @@ Example of executing unit tests of Users MS:
 ![image](https://github.com/Team-07-Looney/looney-general/assets/71547534/f63d9770-061a-4f9a-a8fb-904872128cc2)
 
 ## 2.1 Unit tests are automatically executed inside the development pipeline
+[Testing workflow](https://github.com/Team-07-Looney/looney-general/blob/main/.github/workflows/unit-tests.yml)
 
 ## 2.2 A linter is added to the pipeline and adjusted in accordance to the teams coding standards
+[Linting workflow](https://github.com/Team-07-Looney/looney-general/blob/development/.github/workflows/eslint-check.yml)
+
 ## 3.1 Every sprint, the code coverage is increased, proven with output of metric tools
+- Sprint 1 - no coverage
+- Sprint 2 - MS Users 88% coverage:
