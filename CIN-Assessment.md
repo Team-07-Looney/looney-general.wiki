@@ -151,6 +151,7 @@ On every pull request we specify testing path that should be followed by a perso
 <img width="800" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/71547534/5b3c22c6-c993-4766-a2a9-2ea7e1f5e18e">
 
 ## 2.7 Project documentation is updated for every release (to support onboarding a new developer/tester)
+Every sprint we updated our GitHub Wiki with new information about important functionality and documentation about project itself (e.g. branching model)
 ## 2.8 The new software is tested with the end user (acceptance test)
 As was mentioned in 1.4, we held a testing session every sprint with our end users. Besides finding out new bugs, we would ask testers if the application was appealing for them (from design perspective, functionality, overall feelings etc. Check the image from 1.4 for detailed feedback that we got).
 ## 3.1 A (release schedule) planning is made for the long run, co-ordinated with the end user and developers
