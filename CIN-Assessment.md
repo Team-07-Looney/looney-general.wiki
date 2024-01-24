@@ -182,9 +182,23 @@ Example of executing unit tests of Users MS:
 ## 2.1 Unit tests are automatically executed inside the development pipeline
 [Testing workflow](https://github.com/Team-07-Looney/looney-general/blob/main/.github/workflows/unit-tests.yml)
 
+
+![image](https://github.com/Team-07-Looney/looney-general/assets/71547534/c9d2a368-b8de-45d0-89d5-1dcddb1ed7ab)
+
+
 ## 2.2 A linter is added to the pipeline and adjusted in accordance to the teams coding standards
 [Linting workflow](https://github.com/Team-07-Looney/looney-general/blob/development/.github/workflows/eslint-check.yml)
+
+
 [ESLint config](https://github.com/Team-07-Looney/looney-general/blob/main/backend/users/code/.eslintrc.json)
+
+
+![image](https://github.com/Team-07-Looney/looney-general/assets/71547534/4cf61847-b47e-4707-b39d-7a8f995c0485)
+
+
+## 2.3 An advanced static code analysis tool is run by the CI pipeline reporting code metrics such as: code smells, cyclomatic complexity, code coverage
+<img width="695" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/a33e8f7a-52d2-4eea-be16-2d6bfd453736">
+
 
 ## 3.1 Every sprint, the code coverage is increased, proven with output of metric tools
 ### Sprint 1 - 0% coverage throughout all microservices
@@ -194,6 +208,3 @@ Example of executing unit tests of Users MS:
 
 ### Sprint 3 - MS Users 88% coverage | MS Moods 67% coverage
 <img width="302" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/6b8c6afc-8547-4ebb-a769-c21c2284a25d">
-
-## 3.2 An advanced static code analysis tool is run by the CI pipeline reporting code metrics such as: code smells, cyclomatic complexity, code coverage
-<img width="695" alt="image" src="https://github.com/Team-07-Looney/looney-general/assets/77020646/a33e8f7a-52d2-4eea-be16-2d6bfd453736">
