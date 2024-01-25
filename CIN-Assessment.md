@@ -81,7 +81,7 @@ See above - 1.1 A suitable development pipeline is chosen for the application
 ![Untitled](https://github.com/Team-07-Looney/looney-general/assets/77020646/8cef2fa4-2825-4085-a1bc-9dded9038aa9)
 
 ## 2.4 (Containerization is applied) The software code is packaged, tested and deployed with all the required dependencies e.g. using Docker
-Refer to the .yml and the documentation that needs to be updated
+Refer to the .yml and the documentation
 
 ## 3.1 Environmental parameters are managed separately
 Show that each container has a .env example and that unit testing sets the node env to testing for example
