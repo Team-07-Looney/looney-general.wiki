@@ -78,6 +78,7 @@ See above - 1.1 A suitable development pipeline is chosen for the application
 
 ## 2.3 The operation of the pipeline is made clear by means of a UML sequence diagram
 ![image](https://github.com/Team-07-Looney/looney-general/assets/77020646/36a57665-fbc9-4889-9a2d-4b4c2cfc541f)
+![Untitled](https://github.com/Team-07-Looney/looney-general/assets/77020646/8cef2fa4-2825-4085-a1bc-9dded9038aa9)
 
 ## 2.4 (Containerization is applied) The software code is packaged, tested and deployed with all the required dependencies e.g. using Docker
 Refer to the .yml and the documentation that needs to be updated
