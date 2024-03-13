@@ -14,7 +14,7 @@ The following document will contain information on the team and organization, se
 ### Team Members
 * **Ana Rivera Faraco** - [anafaraco01](https://github.com/anafaraco01) - _strength: backend, team work and quick learning / weakness: design and research_
 * **Valeria Stamenova** - [v-stamenova](https://github.com/v-stamenova) - _strength: backend and database / weakness: frontend_
-* **Ihor Novikov** - [IGORnvk](https://github.com/IGORnvk) - _strength: frontend and backend / weakness: team work, collaboration, xd and speach_
+* **Ihor Novikov** - [IGORnvk](https://github.com/IGORnvk) - _strength: frontend and backend / weakness: speach_
 * **Jessica Dinova** - [JessicaDinova](https://github.com/JessicaDinova) - _strength: front end / weakness: research and java_
 * **Laura Birau** - [LauraBirau](https://github.com/LauraBirau) - _strength: logic and backend / weakness: frontend_
 * **Daniel Bartha** - [DanielBartha](https://github.com/DanielBartha) - _strength: research / weakness: database and logic_
