@@ -84,10 +84,10 @@ The following document will contain information on the team and organization, se
 
 ### Sprint 3
 #### Roles
-* **Team Coach**: tbc
-* **Tracker**: tbc
-* **On-site Customer**: tbc
-* **Developers**: tbc
+* **Team Coach**: Daniel
+* **Tracker**: Ana
+* **On-site Customer**: Ihor
+* **Developers**: Jessica, Laura and Valeria
 
 #### Minimum viable product (Roadmap - MVP)
 * Robot final version - hardware and software wise
